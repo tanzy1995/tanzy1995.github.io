@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zhiyuan Tan — Pharmacometrics &amp; Clinical Pharmacology</title>
+  <meta name="description" content="Zhiyuan Tan, PhD — postdoctoral researcher in clinical pharmacology and pharmacometrics at Ghent University. Population PK/PD, model-informed precision dosing (MIPD), and PBPK of antibiotics in critically ill children." />
+  <meta name="author" content="Zhiyuan Tan" />
+  <link rel="canonical" href="https://tanzy1995.github.io/" />
+  <meta name="theme-color" content="#1A5276" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Zhiyuan Tan — Pharmacometrics &amp; Clinical Pharmacology" />
+  <meta property="og:description" content="Postdoctoral researcher at Ghent University. Population PK/PD, MIPD and PBPK of antibiotics in critically ill children." />
+  <meta property="og:url" content="https://tanzy1995.github.io/" />
+  <meta property="og:image" content="https://tanzy1995.github.io/assets/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Zhiyuan Tan — Pharmacometrics &amp; Clinical Pharmacology" />
+  <meta name="twitter:description" content="Postdoctoral researcher at Ghent University. Population PK/PD, MIPD and PBPK of antibiotics in critically ill children." />
+  <meta name="twitter:image" content="https://tanzy1995.github.io/assets/img/og-image.png" />
+
+  <!-- Icons -->
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+
+  <!-- Set theme before paint to avoid flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Fonts (graceful fallback to system fonts if blocked) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- Structured data (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Zhiyuan Tan",
+    "jobTitle": "Postdoctoral Researcher in Clinical Pharmacology and Pharmacometrics",
+    "url": "https://tanzy1995.github.io/",
+    "email": "mailto:zhiyuan.tan@ugent.be",
+    "image": "https://tanzy1995.github.io/assets/img/headshot.jpg",
+    "worksFor": { "@type": "Organization", "name": "Ghent University" },
+    "alumniOf": [
+      { "@type": "Organization", "name": "Leiden University" },
+      { "@type": "Organization", "name": "Peking University" },
+      { "@type": "Organization", "name": "Zhengzhou University" }
+    ],
+    "knowsAbout": ["Pharmacometrics", "Population pharmacokinetics", "Model-informed precision dosing", "Physiologically-based pharmacokinetics", "Antibiotics", "Critically ill children"],
+    "sameAs": [
+      "https://research.ugent.be/web/person/zhiyuan-tan-0/en",
+      "https://www.universiteitleiden.nl/en/staffmembers/zhiyuan-tan",
+      "https://scholar.google.com/citations?user=--7tQvcAAAAJ&hl=en",
+      "https://orcid.org/0000-0003-2681-6932",
+      "https://www.linkedin.com/in/zhiyuan-tan-61713a15a/",
+      "https://github.com/tanzy1995"
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Inline SVG icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M1.5 8.67v8.58a3 3 0 0 0 3 3h15a3 3 0 0 0 3-3V8.67l-8.928 5.493a3 3 0 0 1-3.144 0L1.5 8.67Z"/><path d="M22.5 6.908V6.75a3 3 0 0 0-3-3h-15a3 3 0 0 0-3 3v.158l9.714 5.978a1.5 1.5 0 0 0 1.572 0L22.5 6.908Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.93 6h-2.95a15.6 15.6 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8ZM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96ZM4.26 14a7.96 7.96 0 0 1 0-4h3.38a16.6 16.6 0 0 0 0 4H4.26Zm.81 2h2.95c.37 1.32.83 2.5 1.38 3.56A8.03 8.03 0 0 1 5.07 16Zm2.95-8H5.07a8.03 8.03 0 0 1 4.33-3.56A15.6 15.6 0 0 0 8.02 8ZM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96ZM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4Zm.27 5.56c.55-1.06 1.01-2.24 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56ZM16.36 14a16.6 16.6 0 0 0 0-4h3.38a7.96 7.96 0 0 1 0 4h-3.38Z"/></symbol>
+    <symbol id="i-scholar" viewBox="0 0 24 24"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5s-5.548 1.749-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></symbol>
+    <symbol id="i-orcid" viewBox="0 0 24 24"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947 0 .525-.422.947-.947.947-.525 0-.946-.422-.946-.947 0-.516.421-.947.946-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.5 11.5 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15.5a1 1 0 0 1-.7-.29l-4.5-4.5 1.4-1.42L11 12.1V3h2v9.1l2.8-2.8 1.4 1.41-4.5 4.5a1 1 0 0 1-.7.29ZM5 19h14v2H5z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0-13a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V5a1 1 0 0 1 1-1Zm0 14a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1ZM4 11a1 1 0 1 1 0 2H3a1 1 0 1 1 0-2h1Zm17 0a1 1 0 1 1 0 2h-1a1 1 0 1 1 0-2h1ZM5.64 5.64a1 1 0 0 1 1.42 0l.7.7a1 1 0 0 1-1.41 1.42l-.71-.7a1 1 0 0 1 0-1.42Zm11.9 11.9a1 1 0 0 1 1.42 0l.7.7a1 1 0 0 1-1.41 1.42l-.71-.7a1 1 0 0 1 0-1.42ZM18.36 5.64a1 1 0 0 1 0 1.42l-.7.7a1 1 0 1 1-1.42-1.41l.7-.71a1 1 0 0 1 1.42 0ZM6.46 17.54a1 1 0 0 1 0 1.42l-.7.7a1 1 0 0 1-1.42-1.41l.7-.71a1 1 0 0 1 1.42 0Z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21.64 13a1 1 0 0 0-1.05-.14 8 8 0 0 1-10.45-10.45 1 1 0 0 0-1.18-1.32A10 10 0 1 0 22.96 14.2a1 1 0 0 0-.32-1.2Z"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 8.5a1 1 0 0 1 .7.29l4.5 4.5-1.4 1.42L13 11.9V21h-2v-9.1l-2.8 2.8-1.4-1.41 4.5-4.5A1 1 0 0 1 12 8.5Z"/></symbol>
+  </svg>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="wordmark" href="#top">Zhiyuan&nbsp;Tan</a>
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch colour theme">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+        <button id="nav-toggle" class="icon-btn nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span class="burger" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO / ABOUT ===================== -->
+    <section id="about" class="hero" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Pharmacometrics &amp; Clinical Pharmacology</p>
+          <h1 id="hero-name">Zhiyuan Tan</h1>
+          <p class="role">Postdoctoral Researcher · Ghent University</p>
+          <p class="lead">
+            Pharmacometrician and clinical pharmacist specialising in population PK/PD
+            modelling, model-informed precision dosing (MIPD) and physiologically-based
+            pharmacokinetics (PBPK). I hold a PhD in clinical pharmacology from Leiden
+            University and currently work on <strong>antibiotic tissue penetration and
+            target-site PK/PD in critically ill children</strong>.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="assets/cv/CV_ZhiyuanTan_EN.pdf" download>
+              <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg> Download CV
+            </a>
+            <a class="btn btn-ghost" href="mailto:zhiyuan.tan@ugent.be">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg> Email me
+            </a>
+          </div>
+          <ul class="link-row" aria-label="Profiles">
+            <li><a href="https://scholar.google.com/citations?user=--7tQvcAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"><svg class="icon" aria-hidden="true"><use href="#i-scholar"></use></svg></a></li>
+            <li><a href="https://orcid.org/0000-0003-2681-6932" target="_blank" rel="noopener" aria-label="ORCID"><svg class="icon" aria-hidden="true"><use href="#i-orcid"></use></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/zhiyuan-tan-61713a15a/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a></li>
+            <li><a href="https://github.com/tanzy1995" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a></li>
+            <li><a href="https://research.ugent.be/web/person/zhiyuan-tan-0/en" target="_blank" rel="noopener" aria-label="Ghent University profile"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></a></li>
+          </ul>
+          <p class="profile-links-text">
+            University profiles:
+            <a href="https://research.ugent.be/web/person/zhiyuan-tan-0/en" target="_blank" rel="noopener">Ghent</a> ·
+            <a href="https://www.universiteitleiden.nl/en/staffmembers/zhiyuan-tan" target="_blank" rel="noopener">Leiden</a>
+          </p>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/img/headshot.jpg" width="600" height="600"
+               alt="Portrait of Zhiyuan Tan" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== RESEARCH ===================== -->
+    <section id="research" class="section" aria-labelledby="research-h">
+      <div class="container">
+        <h2 id="research-h" class="section-title">Research</h2>
+
+        <h3 class="sub-title">Research interests</h3>
+        <ul class="chips" aria-label="Research interests">
+          <li>Population PK/PD modelling</li>
+          <li>Model-informed precision dosing (MIPD)</li>
+          <li>Physiologically-based PK (PBPK)</li>
+          <li>Antibiotic tissue penetration &amp; PK/PD target attainment</li>
+          <li>Critically ill children</li>
+          <li>Therapeutic drug monitoring</li>
+          <li>Optimal / limited-sampling design</li>
+        </ul>
+
+        <h3 class="sub-title">Current projects <span class="muted">· Ghent University, 2025–present</span></h3>
+        <div class="cards">
+          <article class="card">
+            <span class="tag">TACTIC</span>
+            <h4>Piperacillin/tazobactam tissue PK</h4>
+            <p>Plasma and interstitial-fluid population PK in critically ill children via microdialysis, with probability-of-target-attainment (PTA) simulations.</p>
+          </article>
+          <article class="card">
+            <span class="tag">TACTIC</span>
+            <h4>Amoxicillin/clavulanic acid</h4>
+            <p>Plasma and interstitial-fluid population PK in critically ill neonates and children.</p>
+          </article>
+          <article class="card">
+            <span class="tag">MOMENTUM trial</span>
+            <h4>MIPD of β-lactams</h4>
+            <p>Model-informed precision dosing of amoxicillin/clavulanate, piperacillin/tazobactam and meropenem in critically ill children.</p>
+          </article>
+          <article class="card">
+            <span class="tag">PBPK</span>
+            <h4>Antibiotic target-site exposure in sepsis</h4>
+            <p>Minimal-PBPK simulation of unbound plasma concentrations and PK/PD target attainment in adult and paediatric sepsis.</p>
+          </article>
+          <article class="card">
+            <span class="tag">PBPK</span>
+            <h4>Flucloxacillin food-effect</h4>
+            <p>Physiologically-based modelling of the fasted-versus-fed food effect on oral flucloxacillin.</p>
+          </article>
+          <article class="card">
+            <span class="tag">CNS-PBPK</span>
+            <h4>Paracetamol CNS exposure</h4>
+            <p>Middle-out CNS-PBPK (LeiCNS-PK3.0) modelling of central-nervous-system exposure in paediatric intensive care.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PUBLICATIONS & TALKS ===================== -->
+    <section id="publications" class="section section-alt" aria-labelledby="pub-h">
+      <div class="container">
+        <h2 id="pub-h" class="section-title">Publications &amp; talks</h2>
+
+        <h3 class="sub-title">Peer-reviewed publications</h3>
+        <ol class="pubs">
+          <li>
+            <span class="authors"><strong>Tan Z</strong>, Sancho-Araiz A, Völler S, et al.</span>
+            Advancing precision dosing of 5-FU: population PK model development, limited sampling strategies, and fit-for-use application.
+            <span class="venue">Clin Pharmacokinet.</span> 2026.
+            <a class="doi" href="https://doi.org/10.1007/s40262-026-01645-1" target="_blank" rel="noopener">DOI</a>
+          </li>
+          <li>
+            <span class="authors"><strong>Tan Z</strong>, Völler S, Yin A, et al.</span>
+            Model-informed dose optimization of pazopanib in real-world cancer patients.
+            <span class="venue">Clin Pharmacokinet.</span> 2025;64:715–728.
+          </li>
+          <li>
+            <span class="authors"><strong>Tan Z</strong>, Völler S, Sancho-Araiz A, et al.</span>
+            A systematic evaluation of the dosing regimens for approved targeted therapies and immune checkpoint inhibitors in metastatic renal cell carcinoma from a Project OPTIMUS perspective.
+            <span class="venue">J Clin Pharmacol.</span> 2025.
+            <a class="doi" href="https://doi.org/10.1002/jcph.70035" target="_blank" rel="noopener">DOI</a>
+          </li>
+          <li>
+            <span class="authors"><strong>Tan Z</strong>, Völler S, Yin A, et al.</span>
+            Population pharmacokinetics of cabozantinib in metastatic renal cell carcinoma patients: towards drug-expense-saving regimens.
+            <span class="venue">Clin Pharmacokinet.</span> 2024;63:857–869.
+          </li>
+          <li>
+            <span class="authors">Liu W*, <strong>Tan Z</strong>*, Yang P*, Yu Z, Yao X, et al.</span>
+            Model-based exploration of the rationality of off-label use of cetirizine in Chinese pediatric patients: a prospective cohort study.
+            <span class="venue">Front Pharmacol.</span> 2024;15:1322788. <span class="note">(*equal first authorship)</span>
+          </li>
+          <li>
+            <span class="authors"><strong>Tan Z</strong>, Yu Z, Chen K, Liu W, Zhao R.</span>
+            Effects of pharmacist-led clinical pathway/order sets on cancer patients: a systematic review.
+            <span class="venue">Front Pharmacol.</span> 2021;12:617678.
+          </li>
+          <li>
+            <span class="authors"><strong>Tan Z</strong>, Liu W, Guo H, Hu K, Zhao R.</span>
+            Severe toxic effects of low-dose methotrexate treatment for placenta accreta in a patient with methylenetetrahydrofolate reductase mutations.
+            <span class="venue">J Clin Pharm Ther.</span> 2020;45(1):214–217.
+          </li>
+          <li>
+            <span class="authors">Thakur A, <strong>Tan Z</strong>, Kameyama T, et al.</span>
+            Bioanalytical strategies in drug discovery and development.
+            <span class="venue">Drug Metab Rev.</span> 2021;53(3):434–458.
+          </li>
+        </ol>
+        <p class="muted small">Full list and metrics on <a href="https://scholar.google.com/citations?user=--7tQvcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://orcid.org/0000-0003-2681-6932" target="_blank" rel="noopener">ORCID</a>.</p>
+
+        <h3 class="sub-title">Selected presentations</h3>
+        <div class="talks">
+          <div>
+            <h4 class="talks-head">Oral</h4>
+            <ul class="talk-list">
+              <li>Modelling antibiotic tissue penetration in critically ill children. <span class="venue">24th BeNeLux Quantitative Pharmacology Meeting</span>, Ghent, Apr 2026.</li>
+              <li>Towards model-informed precision dosing and optimal sampling of 5-FU for gastrointestinal cancers. <span class="venue">23rd IATDMCT</span>, Singapore, Sep 2025.</li>
+              <li>Exposure–toxicity relationship of pazopanib in real-world mRCC and soft-tissue sarcoma patients. <span class="venue">16th EACPT</span>, Rotterdam, Jun 2024.</li>
+              <li>Model-informed dose optimization of pazopanib in real-world cancer patients. <span class="venue">20th BeNeLux Quantitative Pharmacology Meeting</span>, Leuven, Apr 2024.</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="talks-head">Posters — PAGE</h4>
+            <ul class="talk-list">
+              <li>Model-informed dose optimization of pazopanib in real-world cancer patients. <span class="venue">32nd PAGE</span>, 2024. <a href="https://www.page-meeting.org/?abstract=11107" target="_blank" rel="noopener">Abstr 11107</a></li>
+              <li>Population PK analysis of pazopanib in adult mRCC and soft-tissue sarcoma patients. <span class="venue">31st PAGE</span>, 2023. <a href="https://www.page-meeting.org/?abstract=10553" target="_blank" rel="noopener">Abstr 10553</a></li>
+              <li>Population pharmacokinetics of cabozantinib in adult mRCC patients: real-world data. <span class="venue">30th PAGE</span>, 2022. <a href="https://www.page-meeting.org/?abstract=10056" target="_blank" rel="noopener">Abstr 10056</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION & EXPERIENCE ===================== -->
+    <section id="experience" class="section" aria-labelledby="exp-h">
+      <div class="container">
+        <h2 id="exp-h" class="section-title">Education &amp; experience</h2>
+
+        <h3 class="sub-title">Education</h3>
+        <ul class="timeline">
+          <li>
+            <div class="t-head"><span class="t-role">PhD, Clinical Pharmacology</span><span class="t-date">Sep 2021 – Oct 2025 · defended 31 Mar 2026</span></div>
+            <div class="t-org">Systems Pharmacology &amp; Pharmacy (LACDR) and Clinical Pharmacy &amp; Toxicology (LUMC), Leiden University</div>
+            <p class="t-detail"><em>Thesis:</em> From labelled to the optimal clinical dose — model-informed dose optimization in medical oncology practice. Supervisors: Prof. dr. C.A.J. Knibbe, Dr. D.J.A.R. Moes, Dr. S. Völler.</p>
+          </li>
+          <li>
+            <div class="t-head"><span class="t-role">MSc, Clinical Pharmacy</span><span class="t-date">Sep 2017 – Jun 2020</span></div>
+            <div class="t-org">Peking University Third Hospital, Peking University, Beijing</div>
+            <p class="t-detail">TDM-based clinical practice and individualised dosing in haematology. Peking University Outstanding Graduate; Merit (Model) Student.</p>
+          </li>
+          <li>
+            <div class="t-head"><span class="t-role">BSc, Pharmacy</span><span class="t-date">Sep 2013 – Jun 2017</span></div>
+            <div class="t-org">Zhengzhou University, Zhengzhou</div>
+            <p class="t-detail">Henan Province Outstanding Graduate.</p>
+          </li>
+        </ul>
+
+        <h3 class="sub-title">Professional &amp; research experience</h3>
+        <ul class="timeline">
+          <li>
+            <div class="t-head"><span class="t-role">Postdoctoral Researcher</span><span class="t-date">Nov 2025 – present</span></div>
+            <div class="t-org">Ghent University Hospital / Faculty of Medicine &amp; Health Sciences, Ghent University, Belgium</div>
+            <ul class="bullets">
+              <li>Population PK/PD of antibiotic tissue distribution in critically ill children.</li>
+              <li>Microdialysis- and CNS-PBPK–based modelling of target-site drug exposure.</li>
+            </ul>
+          </li>
+          <li>
+            <div class="t-head"><span class="t-role">Clinical Research Associate <span class="muted">(part-time)</span></span><span class="t-date">Oct 2021 – present</span></div>
+            <div class="t-org">Leiden University Medical Center (LUMC), the Netherlands</div>
+            <ul class="bullets">
+              <li>Dutch GCP certification (BROK); single-centre protocol design and execution.</li>
+              <li>Modelling and analysis support for multicentre studies.</li>
+            </ul>
+          </li>
+          <li>
+            <div class="t-head"><span class="t-role">PK/PD Analyst</span><span class="t-date">Jul 2020 – Jul 2021</span></div>
+            <div class="t-org">Caidya (Clinical Pharmacology), Shanghai, China</div>
+            <ul class="bullets">
+              <li>Early-phase clinical trial design; PK/PD modelling and simulation to support early clinical-development decisions and model-based protocol optimisation.</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== TEACHING & SKILLS ===================== -->
+    <section id="teaching" class="section section-alt" aria-labelledby="teach-h">
+      <div class="container">
+        <h2 id="teach-h" class="section-title">Teaching &amp; skills</h2>
+        <div class="two-col">
+          <div>
+            <h3 class="sub-title">Teaching &amp; supervision</h3>
+            <ul class="bullets spaced">
+              <li><strong>Co-supervisor</strong>, PhD researcher — Ghent University (Nov 2025 – present).</li>
+              <li><strong>Supervisor</strong>, BSc theses — Leiden University (2022–2023, 2023–2024).</li>
+              <li><strong>Teaching assistant</strong>, Pharmacokinetics &amp; Pharmacodynamics (BSc) — Leiden University.</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="sub-title">Technical &amp; methodological skills</h3>
+            <dl class="skills">
+              <dt>Pharmacometrics</dt>
+              <dd>Population PK/PD modelling and simulation; optimal / limited-sampling strategies.</dd>
+              <dt>PBPK</dt>
+              <dd>PK-Sim/MoBi; minimal-PBPK / ODE models; CNS-PBPK (LeiCNS-PK3.0).</dd>
+              <dt>Programming &amp; simulation</dt>
+              <dd>R · R Shiny · Git.</dd>
+              <dt>Clinical &amp; bioanalytical</dt>
+              <dd>Microdialysis probe-recovery calibration; therapeutic drug monitoring; GCP-certified clinical-research conduct.</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section" aria-labelledby="contact-h">
+      <div class="container">
+        <h2 id="contact-h" class="section-title">Contact</h2>
+        <div class="two-col">
+          <div>
+            <p class="lead">Open to collaborations in pharmacometrics, MIPD and infectious-disease PK/PD. The fastest way to reach me is by email.</p>
+            <ul class="contact-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg> <a href="mailto:zhiyuan.tan@ugent.be">zhiyuan.tan@ugent.be</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg> Ghent, Belgium</li>
+            </ul>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="assets/cv/CV_ZhiyuanTan_EN.pdf" download>
+                <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg> Download CV
+              </a>
+            </div>
+            <ul class="link-row" aria-label="Profiles">
+              <li><a href="https://scholar.google.com/citations?user=--7tQvcAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"><svg class="icon" aria-hidden="true"><use href="#i-scholar"></use></svg></a></li>
+              <li><a href="https://orcid.org/0000-0003-2681-6932" target="_blank" rel="noopener" aria-label="ORCID"><svg class="icon" aria-hidden="true"><use href="#i-orcid"></use></svg></a></li>
+              <li><a href="https://www.linkedin.com/in/zhiyuan-tan-61713a15a/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a></li>
+              <li><a href="https://github.com/tanzy1995" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="sub-title">Certification, languages &amp; memberships</h3>
+            <dl class="skills">
+              <dt>Certification</dt>
+              <dd>Dutch GCP / clinical-investigator certification (BROK).</dd>
+              <dt>Languages</dt>
+              <dd>Mandarin Chinese (native) · English (professional) · Dutch (A2).</dd>
+              <dt>Memberships</dt>
+              <dd>IATDMCT (Biologics, Oncology &amp; PMX committee member) · American College of Clinical Pharmacology<span class="reg">®</span> (ACCP) · ASCPT.</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> Zhiyuan Tan · Ghent, Belgium</p>
+      <a class="to-top" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
